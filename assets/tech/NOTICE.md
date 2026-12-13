@@ -34,11 +34,11 @@ The previously used conceptual pictograms have been removed or replaced with pro
 
 - [cilium](https://github.com/cncf/artwork/blob/main/projects/cilium/icon/color/cilium_icon-color.svg) — upstream blob `d3df89b0a0b51c120922bc2917ef9731f8c72a23`
 - [gateway-api](https://github.com/kubernetes-sigs/gateway-api/blob/main/site/static/images/logo/logo.svg) — upstream blob `da33c5a2394b943d363c888eb28f0c3846fff17e`
-- [cluster-api](https://github.com/kubernetes-sigs/cluster-api/blob/main/docs/logos/icons/cluster.svg) — upstream blob `dce5a5632fd296ab72e825a68e3179815ec915be`
+- [cluster-api](https://github.com/kubernetes-sigs/cluster-api/blob/main/docs/logos/kubernetes-cluster-logos_final-02.svg) — upstream blob `2133449fe18f9621c844a08f7bdfcacb8dfc6904` (official project README artwork)
 - [kamaji](https://github.com/clastix/kamaji/blob/master/assets/logo.svg) — upstream blob `b53bb30dedbf5f8139d878bf3cadf776529e4458`
 - [cosign](https://github.com/sigstore/community/blob/main/artwork/cosign/icons/color/sigstore_cosign-icon-color.svg) — upstream blob `d7f060112bba7672bc4ff443c0856676c7835a09`
 
-Cluster API uses its official cluster resource icon, not a separate project brand mark. All artwork remains subject to the respective project trademark policies.
+Cluster API uses the artwork displayed in its official project README. All artwork remains subject to the respective project trademark policies.
 
 ## Updated and added artwork
 
