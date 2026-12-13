@@ -58,5 +58,7 @@ Docker uses the updated symbol; see [Docker brand resources](https://www.docker.
 - [nuxt](https://github.com/devicons/devicon/blob/master/icons/nuxt/nuxt-original.svg) — upstream blob `257aee70de8856a541991f171a97b0e4932ef5fe`.
 - [vuejs](https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg) — upstream blob `27afad0c44c4d0e3d2d1f52f8f5e797e6d46f014`.
 
-- [Grafana Alloy](https://github.com/grafana/alloy/blob/main/docs/sources/assets/logo_alloy_dark.svg) — upstream blob `826e7350b058163d9b46e9b55f5439b0b17667f2`.
+- [Grafana Alloy icon](https://github.com/grafana/alloy/blob/main/docs/sources/assets/alloy_icon_orange.svg) — upstream blob `bea56291cec6f315ef49a3df58173bc061d6a48d`.
 - [Vite](https://github.com/simple-icons/simple-icons/blob/develop/icons/vite.svg) — upstream blob `239789a450e45c9a883b013cf17f0f8528910bb5`.
+
+Helm, Renovate, VictoriaMetrics and Trivy use contrast-adjusted monochrome colors, retaining their original vector shapes. No decorative background or border is added.
