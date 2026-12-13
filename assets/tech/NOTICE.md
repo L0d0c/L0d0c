@@ -71,3 +71,7 @@ Helm, Renovate, VictoriaMetrics and Trivy use contrast-adjusted monochrome color
 - [codex.svg](https://github.com/agentclientprotocol/registry/blob/HEAD/codex-acp/icon.svg) — upstream blob `42c78a06cc4d8af65ba944ba330cfdde0a90344e` (registry artwork, fixed contrast color for GitHub image rendering).
 - [claude-code.svg](https://github.com/agentclientprotocol/registry/blob/HEAD/claude-acp/icon.svg) — upstream blob `98dd82db1b3104550cc568fdbd351241ccf16bab` (registry artwork, fixed contrast color for GitHub image rendering).
 - [opencode.svg](https://github.com/agentclientprotocol/registry/blob/HEAD/opencode/icon.svg) — upstream blob `a38d4cf5a96938585022f99f64d051c76572ebcb` (registry artwork, fixed contrast color for GitHub image rendering).
+
+## Mobile contrast exceptions
+
+`kamaji-contrast.svg` and `astro-contrast.svg` reuse the credited artwork above on a neutral light background to preserve visibility on dark and light GitHub themes. The Kamaji icon uses the symbol region of the original logo; original files remain unchanged.
