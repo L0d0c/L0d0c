@@ -28,7 +28,9 @@ Declarative Kubernetes environments, distributed control planes and secure conne
 
 <p><a href="https://kubernetes.io/"><img src="assets/tech/kubernetes.svg" width="30" height="30" alt="" />&nbsp;Kubernetes</a> &nbsp;·&nbsp; <a href="https://www.talos.dev/"><img src="assets/tech/talos.svg" width="30" height="30" alt="" />&nbsp;Talos Linux</a> &nbsp;·&nbsp; <a href="https://cilium.io/"><img src="assets/tech/cilium.svg" width="30" height="30" alt="" />&nbsp;Cilium</a> &nbsp;·&nbsp; <a href="https://gateway-api.sigs.k8s.io/"><img src="assets/tech/gateway-api.svg" width="30" height="30" alt="" />&nbsp;Gateway API</a> &nbsp;·&nbsp; <a href="https://www.docker.com/"><img src="assets/tech/docker.svg" width="30" height="30" alt="" />&nbsp;Docker</a> &nbsp;·&nbsp; <a href="https://cluster-api.sigs.k8s.io/"><img src="assets/tech/cluster-api.svg" width="30" height="30" alt="" />&nbsp;Cluster API</a> &nbsp;·&nbsp; <a href="https://www.cloudflare.com/"><img src="assets/tech/cloudflare.svg" width="30" height="30" alt="" />&nbsp;Cloudflare</a></p>
 
-Multi-cluster work: [Kamaji](https://github.com/clastix/kamaji) · [Karmada](https://karmada.io/) · [kcp](https://www.kcp.io/) · [Capsule](https://projectcapsule.dev/).
+Multi-cluster work:
+
+<p><a href="https://github.com/clastix/kamaji"><img src="assets/tech/kamaji.svg" width="30" height="30" alt="" />&nbsp;Kamaji</a> &nbsp;·&nbsp; <a href="https://karmada.io/"><img src="assets/tech/karmada.svg" width="30" height="30" alt="" />&nbsp;Karmada</a> &nbsp;·&nbsp; <a href="https://www.kcp.io/"><img src="assets/tech/kcp.svg" width="30" height="30" alt="" />&nbsp;kcp</a> &nbsp;·&nbsp; <a href="https://projectcapsule.dev/"><img src="assets/tech/capsule.svg" width="30" height="30" alt="" />&nbsp;Capsule</a></p>
 
 ### GitOps & delivery
 
@@ -44,7 +46,9 @@ Go services and operators, typed APIs and interfaces built around developer expe
 
 <p><a href="https://go.dev/"><img src="assets/tech/go.svg" width="30" height="30" alt="" />&nbsp;Go</a> &nbsp;·&nbsp; <a href="https://www.typescriptlang.org/"><img src="assets/tech/typescript.svg" width="30" height="30" alt="" />&nbsp;TypeScript</a> &nbsp;·&nbsp; <a href="https://nuxt.com/"><img src="assets/tech/nuxt.svg" width="30" height="30" alt="" />&nbsp;Nuxt</a> &nbsp;·&nbsp; <a href="https://vuejs.org/"><img src="assets/tech/vuejs.svg" width="30" height="30" alt="" />&nbsp;Vue</a> &nbsp;·&nbsp; <a href="https://tailwindcss.com/"><img src="assets/tech/tailwindcss.svg" width="30" height="30" alt="" />&nbsp;Tailwind CSS</a> &nbsp;·&nbsp; <a href="https://www.python.org/"><img src="assets/tech/python.svg" width="30" height="30" alt="" />&nbsp;Python</a></p>
 
-Frontend modernization in progress: [React](https://react.dev/) · [Astro](https://astro.build/) · [Vite](https://vite.dev/).
+Frontend modernization in progress:
+
+<p><a href="https://react.dev/"><img src="assets/tech/react.svg" width="30" height="30" alt="" />&nbsp;React</a> &nbsp;·&nbsp; <a href="https://astro.build/"><img src="assets/tech/astro.svg" width="30" height="30" alt="" />&nbsp;Astro</a> &nbsp;·&nbsp; <a href="https://vite.dev/"><img src="assets/tech/vite.svg" width="30" height="30" alt="" />&nbsp;Vite</a></p>
 
 ### Data & observability
 
@@ -52,7 +56,7 @@ Persistent data, reliable backups and actionable metrics and logs.
 
 <p><a href="https://www.postgresql.org/"><img src="assets/tech/postgresql.svg" width="30" height="30" alt="" />&nbsp;PostgreSQL</a> &nbsp;·&nbsp; <a href="https://cloudnative-pg.io/"><img src="assets/tech/cloudnativepg.svg" width="30" height="30" alt="" />&nbsp;CloudNativePG</a> &nbsp;·&nbsp; <a href="https://victoriametrics.com/"><img src="assets/tech/victoriametrics.svg" width="30" height="30" alt="" />&nbsp;VictoriaMetrics</a> &nbsp;·&nbsp; <a href="https://grafana.com/"><img src="assets/tech/grafana.svg" width="30" height="30" alt="" />&nbsp;Grafana</a> &nbsp;·&nbsp; <a href="https://velero.io/"><img src="assets/tech/velero.svg" width="30" height="30" alt="" />&nbsp;Velero</a></p>
 
-[VictoriaLogs](https://docs.victoriametrics.com/victorialogs/) for logs · [Grafana Alloy](https://grafana.com/oss/alloy/) for telemetry collection · [OpenTelemetry](https://opentelemetry.io/) for instrumentation · [Barman](https://pgbarman.org/) for database backups.
+<p><a href="https://grafana.com/oss/alloy/"><img src="assets/tech/alloy.svg" width="100" alt="Grafana Alloy" /></a> &nbsp;·&nbsp; <a href="https://opentelemetry.io/"><img src="assets/tech/opentelemetry.svg" width="30" height="30" alt="" />&nbsp;OpenTelemetry</a> &nbsp;·&nbsp; <a href="https://docs.victoriametrics.com/victorialogs/">VictoriaLogs</a> &nbsp;·&nbsp; <a href="https://pgbarman.org/">Barman</a></p>
 
 ### Security & identity
 
