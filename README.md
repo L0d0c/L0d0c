@@ -26,6 +26,8 @@ A curated view of the tools I use across application development and platform en
 
 ### Cloud Native & Multi-Cluster
 
+<img src="assets/illustrations/cloud-native.png" width="100%" alt="Cloud-native orchestration and connected Kubernetes clusters" />
+
 Declarative Kubernetes environments, distributed control planes and secure connectivity.
 
 <p><a href="https://kubernetes.io/"><img src="assets/tech/kubernetes.svg" width="22" height="22" alt="" />&nbsp;Kubernetes</a> ·
@@ -60,6 +62,8 @@ Persistent data, reliable backups and actionable metrics and logs.
 
 ### GitOps & Automation
 
+<img src="assets/illustrations/gitops.png" width="100%" alt="GitOps automation pipeline from repositories to environments" />
+
 Reproducible infrastructure, continuous reconciliation and automated software delivery.
 
 <p><a href="https://fluxcd.io/"><img src="assets/tech/flux.svg" width="22" height="22" alt="" />&nbsp;Flux</a> ·
@@ -73,6 +77,8 @@ Reproducible infrastructure, continuous reconciliation and automated software de
 
 ### Security & Identity
 
+<img src="assets/illustrations/security.png" width="100%" alt="Zero Trust, identity and access policy" />
+
 Identity-aware access, policy enforcement, secure delivery and secret management.
 
 <p><a href="https://goauthentik.io/"><img src="assets/tech/authentik.svg" width="22" height="22" alt="" />&nbsp;Authentik</a> ·
@@ -84,6 +90,8 @@ Identity-aware access, policy enforcement, secure delivery and secret management
 [External Secrets Operator](https://external-secrets.io/) · [OAuth 2.0](https://oauth.net/2/) · [Gitleaks](https://github.com/gitleaks/gitleaks).
 
 ### AI Agents & Developer Experience
+
+<img src="assets/illustrations/ai-agents.png" width="100%" alt="AI agent workflows and developer tooling" />
 
 Connecting developer tools and agents to controlled workflows, with explicit permissions and human review.
 
