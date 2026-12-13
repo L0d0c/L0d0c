@@ -32,20 +32,28 @@ A developer platform for managing applications from development to production, w
 <details>
 <summary><strong>More technologies and work in progress</strong></summary>
 
-**Multi-cluster & infrastructure**
+<p><strong>Multi-cluster & infrastructure</strong></p>
+
 <p><a href="https://cluster-api.sigs.k8s.io/"><img src="assets/tech/cluster-api.svg" width="22" alt="" />&nbsp;Cluster API</a> &nbsp; <a href="https://gateway-api.sigs.k8s.io/"><img src="assets/tech/gateway-api.svg" width="22" alt="" />&nbsp;Gateway API</a> &nbsp; <a href="https://github.com/clastix/kamaji"><img src="assets/tech/kamaji.svg" width="22" alt="" />&nbsp;Kamaji</a> &nbsp; <a href="https://karmada.io/"><img src="assets/tech/karmada.svg" width="22" alt="" />&nbsp;Karmada</a> &nbsp; <a href="https://www.kcp.io/"><img src="assets/tech/kcp.svg" width="22" alt="" />&nbsp;kcp</a> &nbsp; <a href="https://projectcapsule.dev/"><img src="assets/tech/capsule.svg" width="22" alt="" />&nbsp;Capsule</a></p>
+
 <p><a href="https://www.crossplane.io/"><img src="assets/tech/crossplane.svg" width="22" alt="" />&nbsp;Crossplane</a> &nbsp; <a href="https://projectsveltos.github.io/sveltos/"><img src="assets/tech/sveltos.png" width="22" alt="" />&nbsp;Sveltos</a></p>
-[Actions Runner Controller](https://github.com/actions/actions-runner-controller)
 
-**Security & data**
+<p><a href="https://github.com/actions/actions-runner-controller">Actions Runner Controller</a></p>
+
+<p><strong>Security & data</strong></p>
+
 <p><a href="https://external-secrets.io/"><img src="assets/tech/external-secrets.png" width="22" alt="" />&nbsp;External Secrets Operator</a></p>
-[Gitleaks](https://github.com/gitleaks/gitleaks) · [OAuth 2.0](https://oauth.net/2/) · [Barman](https://pgbarman.org/)
 
-**AI agents & integration**
+<p><a href="https://github.com/gitleaks/gitleaks">Gitleaks</a> · <a href="https://oauth.net/2/">OAuth 2.0</a> · <a href="https://pgbarman.org/">Barman</a></p>
+
+<p><strong>AI agents & integration</strong></p>
+
 <p><a href="https://modelcontextprotocol.io/"><img src="assets/tech/modelcontextprotocol.svg" width="22" alt="" />&nbsp;MCP</a> &nbsp; <a href="https://github.com/openai/codex"><img src="assets/tech/codex.svg" width="22" alt="" />&nbsp;Codex</a> &nbsp; <a href="https://github.com/anthropics/claude-code"><img src="assets/tech/claude-code.svg" width="22" alt="" />&nbsp;Claude Code</a> &nbsp; <a href="https://opencode.ai/"><img src="assets/tech/opencode.svg" width="22" alt="" />&nbsp;OpenCode</a></p>
-Agent integrations in progress: [Agent Client Protocol](https://agentclientprotocol.com/).
 
-**Frontend modernization in progress**
+<p>Agent integrations in progress: <a href="https://agentclientprotocol.com/">Agent Client Protocol</a>.</p>
+
+<p><strong>Frontend modernization in progress</strong></p>
+
 <p><a href="https://react.dev/"><img src="assets/tech/react.svg" width="22" alt="" />&nbsp;React</a> &nbsp; <a href="https://astro.build/"><img src="assets/tech/astro.svg" width="22" alt="" />&nbsp;Astro</a> &nbsp; <a href="https://vite.dev/"><img src="assets/tech/vite.svg" width="22" alt="" />&nbsp;Vite</a></p>
 
 </details>
