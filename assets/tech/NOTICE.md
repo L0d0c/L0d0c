@@ -62,3 +62,12 @@ Docker uses the updated symbol; see [Docker brand resources](https://www.docker.
 - [Vite](https://github.com/simple-icons/simple-icons/blob/develop/icons/vite.svg) — upstream blob `239789a450e45c9a883b013cf17f0f8528910bb5`.
 
 Helm, Renovate, VictoriaMetrics and Trivy use contrast-adjusted monochrome colors, retaining their original vector shapes. No decorative background or border is added.
+
+## Compact profile refresh
+
+- [victorialogs.svg](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/HEAD/src/img/logo.svg) — upstream blob `0ef707178900358888e5a5d11e53e7cc4a9b1de9`.
+- [sveltos.png](https://github.com/projectsveltos/sveltos/blob/HEAD/docs/assets/logo.png) — upstream blob `c7d3ef26d4c390c74878a8d76a9315876863ab7b`.
+- [external-secrets.png](https://github.com/external-secrets/external-secrets/blob/HEAD/assets/eso-logo-large.png) — upstream blob `49d1907cd338de7610fad344bcd4e32800290135`.
+- [codex.svg](https://github.com/agentclientprotocol/registry/blob/HEAD/codex-acp/icon.svg) — upstream blob `42c78a06cc4d8af65ba944ba330cfdde0a90344e` (registry artwork, fixed contrast color for GitHub image rendering).
+- [claude-code.svg](https://github.com/agentclientprotocol/registry/blob/HEAD/claude-acp/icon.svg) — upstream blob `98dd82db1b3104550cc568fdbd351241ccf16bab` (registry artwork, fixed contrast color for GitHub image rendering).
+- [opencode.svg](https://github.com/agentclientprotocol/registry/blob/HEAD/opencode/icon.svg) — upstream blob `a38d4cf5a96938585022f99f64d051c76572ebcb` (registry artwork, fixed contrast color for GitHub image rendering).
