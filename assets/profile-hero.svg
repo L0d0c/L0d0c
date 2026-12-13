@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
+<title id="title">Loïc — L0d0c | Platform Engineering</title><desc id="desc">Cloud-native systems, software architecture and developer experience. An abstract connected platform diagram on a dark blue background.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c33"/><stop offset="1" stop-color="#08111f"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#64e3de"/><stop offset="1" stop-color="#829cff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#335b9b" stop-opacity=".48"/><stop offset="1" stop-color="#335b9b" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#90b0dc" stroke-opacity=".09"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="368" rx="26" fill="url(#bg)" stroke="#34506c" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="368" rx="26" fill="url(#grid)"/>
+<ellipse cx="955" cy="170" rx="245" ry="165" fill="url(#glow)"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+ <rect x="48" y="39" width="178" height="34" rx="17" fill="#192d43" stroke="#38617a"/>
+ <circle cx="66" cy="56" r="4" fill="#64e3de"/><text x="79" y="61" fill="#b9dfeb" font-size="15" font-weight="600" letter-spacing="2">L0D0C / PROFILE</text>
+ <text x="48" y="161" fill="#f3f7ff" font-size="84" font-weight="750" letter-spacing="-4">Hi, I’m Loïc.</text>
+ <text x="52" y="214" fill="url(#accent)" font-size="32" font-weight="650" letter-spacing="-.5">Building cloud-native platforms.</text>
+ <text x="53" y="259" fill="#b9c9de" font-size="20">Platform engineering · DevOps &amp; SRE · Software architecture</text>
+ <path d="M53 293H697" stroke="#33465f"/>
+ <text x="53" y="326" fill="#a2b7d1" font-size="16" letter-spacing="1.4">OPEN SOURCE   /   AUTOMATION   /   DEVELOPER EXPERIENCE</text>
+</g>
+<g fill="none" stroke-linejoin="round">
+ <path d="M955 42 1105 124 955 206 805 124Z" fill="#1d3656" stroke="#6b9bdd" stroke-width="1.5"/>
+ <path d="M805 124v22l150 82 150-82v-22M955 206v22" stroke="#587fae" fill="#14263d"/>
+ <path d="M955 42 1105 124 955 206 805 124Z" fill="#1b3653" stroke="#86b8f2" stroke-width="1.7"/>
+ <path d="M955 72 1050 124 955 176 860 124Z" fill="#294a6b" stroke="#78b8db" stroke-width="1.5"/>
+ <path d="M955 88 1021 124 955 160 889 124Z" fill="#183f51" stroke="#67e4de" stroke-width="2"/>
+ <path d="M929 124h52M955 109v30" stroke="#8ef1ea" stroke-width="3" stroke-linecap="round"/>
+ <path d="M805 191 955 273 1105 191M805 217 955 299 1105 217" stroke="#4a80a8" stroke-width="1.5" stroke-dasharray="5 7"/>
+ <path d="M838 182v46M1072 182v46M955 229v44" stroke="#69d6db" stroke-width="1.5" stroke-dasharray="4 5"/>
+ <circle cx="838" cy="228" r="5" fill="#6de5df" stroke="#172c45" stroke-width="2"/>
+ <circle cx="1072" cy="228" r="5" fill="#6de5df" stroke="#172c45" stroke-width="2"/>
+ <circle cx="955" cy="273" r="5" fill="#6de5df" stroke="#172c45" stroke-width="2"/>
+ <path d="M1128 56h22v22M782 274v22h22" stroke="#7698bd" stroke-width="2"/>
+</g>
+<text x="955" y="337" text-anchor="middle" fill="#8ea9c8" font-family="system-ui, sans-serif" font-size="14" letter-spacing="3">DESIGN · BUILD · OPERATE</text>
+</svg>
