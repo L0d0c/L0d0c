@@ -16,3 +16,20 @@ Artwork from [Devicon](https://github.com/devicons/devicon), distributed under i
 - [prometheus](https://github.com/devicons/devicon/blob/master/icons/prometheus/prometheus-original.svg) — upstream blob `4925b72d7087f8fb8eb47b523f931a2f148beb53`
 - [grafana](https://github.com/devicons/devicon/blob/master/icons/grafana/grafana-original.svg) — upstream blob `0387019732aa7a73300adfb381d1335881326575`
 - [opentelemetry](https://github.com/devicons/devicon/blob/master/icons/opentelemetry/opentelemetry-original.svg) — upstream blob `d7c352f83b294d9073aecb4ddeffea169c745e56`
+
+## Additional artwork
+
+Simple Icons: see [license](LICENSE-simple-icons.md). CNCF project icons: [CNCF artwork](https://github.com/cncf/artwork); respective marks remain property of their owners.
+
+- [cilium](https://github.com/simple-icons/simple-icons/blob/develop/icons/cilium.svg)
+- [renovate](https://github.com/simple-icons/simple-icons/blob/develop/icons/renovate.svg)
+- [opentofu](https://github.com/simple-icons/simple-icons/blob/develop/icons/opentofu.svg)
+- [trivy](https://github.com/simple-icons/simple-icons/blob/develop/icons/trivy.svg)
+- [modelcontextprotocol](https://github.com/simple-icons/simple-icons/blob/develop/icons/modelcontextprotocol.svg)
+- [flux](https://github.com/cncf/artwork/blob/main/projects/flux/icon/color/flux-icon-color.svg)
+- [karmada](https://github.com/cncf/artwork/blob/main/projects/karmada/icon/color/karmada-icon-color.svg)
+- [kcp](https://github.com/cncf/artwork/blob/main/projects/kcp/icon/color/kcp-icon-color.svg)
+- [capsule](https://github.com/cncf/artwork/blob/main/projects/capsule/icon/color/capsule-icon-color.svg)
+- [cloudnativepg](https://github.com/cncf/artwork/blob/main/projects/cloudnativepg/icon/color/cloudnativepg-icon-color.svg)
+
+The Gateway API, Cluster API, Kamaji, S3-compatible storage, Zero Trust, OAuth, Cosign, SBOM, Gitleaks and AI agents tiles are original conceptual pictograms, not official project logos.
