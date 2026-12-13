@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title desc">
+<title id="title">NovaStax — Featured project</title><desc id="desc">A European developer platform. From development to production, without compromising control.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10263b"/><stop offset="1" stop-color="#101726"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#76b7d0" opacity=".14"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="242" rx="22" fill="url(#bg)" stroke="#34536e" stroke-width="2"/><rect x="1" y="1" width="1198" height="242" rx="22" fill="url(#dots)"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="40" y="44" font-size="14" fill="#7ce7df" letter-spacing="2.6" font-weight="650">01 / CURRENTLY BUILDING</text>
+<text x="40" y="108" font-size="58" fill="#f5f9ff" font-weight="740" letter-spacing="-2">NovaStax</text>
+<text x="43" y="145" font-size="23" fill="#c6d6e8" font-weight="550">A European developer platform.</text>
+<text x="43" y="176" font-size="18" fill="#9fb4ca">From development to production, without compromising control.</text>
+<rect x="43" y="195" width="163" height="29" rx="14.5" fill="#1e4652" stroke="#387681"/><text x="124.5" y="215" text-anchor="middle" font-size="14" font-weight="650" fill="#9bf2e9">novastax.cloud ↗</text>
+</g>
+<g font-family="system-ui, sans-serif" text-anchor="middle" font-size="14" font-weight="600">
+<path d="M873 74H948M1003 74h79M873 171H948M1003 171h79M975 98v48" stroke="#5d8cae" stroke-width="2" fill="none"/>
+<g fill="#20354b" stroke="#4a718f"><rect x="765" y="52" width="108" height="44" rx="10"/><rect x="1082" y="52" width="86" height="44" rx="10"/><rect x="765" y="149" width="108" height="44" rx="10"/><rect x="1082" y="149" width="86" height="44" rx="10"/></g>
+<rect x="941" y="98" width="68" height="48" rx="12" fill="#235360" stroke="#78e6df" stroke-width="1.5"/>
+<path d="M948 74v14l27 10 28-10V74M948 171v-14l27-11 28 11v14" fill="none" stroke="#5d8cae" stroke-width="2"/>
+<g fill="#c4d7e8"><text x="819" y="79">Apps</text><text x="1125" y="79">Data</text><text x="819" y="176">Clusters</text><text x="1125" y="176">Agents</text></g>
+<text x="975" y="127" fill="#a5f5ec">Core</text>
+</g>
+</svg>
