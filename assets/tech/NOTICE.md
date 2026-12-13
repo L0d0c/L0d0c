@@ -21,7 +21,6 @@ Artwork from [Devicon](https://github.com/devicons/devicon), distributed under i
 
 Simple Icons: see [license](LICENSE-simple-icons.md). CNCF project icons: [CNCF artwork](https://github.com/cncf/artwork); respective marks remain property of their owners.
 
-- [cilium](https://github.com/simple-icons/simple-icons/blob/develop/icons/cilium.svg)
 - [renovate](https://github.com/simple-icons/simple-icons/blob/develop/icons/renovate.svg)
 - [opentofu](https://github.com/simple-icons/simple-icons/blob/develop/icons/opentofu.svg)
 - [trivy](https://github.com/simple-icons/simple-icons/blob/develop/icons/trivy.svg)
@@ -32,4 +31,14 @@ Simple Icons: see [license](LICENSE-simple-icons.md). CNCF project icons: [CNCF 
 - [capsule](https://github.com/cncf/artwork/blob/main/projects/capsule/icon/color/capsule-icon-color.svg)
 - [cloudnativepg](https://github.com/cncf/artwork/blob/main/projects/cloudnativepg/icon/color/cloudnativepg-icon-color.svg)
 
-The Gateway API, Cluster API, Kamaji, S3-compatible storage, Zero Trust, OAuth, Cosign, SBOM, Gitleaks and AI agents tiles are original conceptual pictograms, not official project logos.
+The previously used conceptual pictograms have been removed or replaced with project-sourced artwork. Concepts without a verified project mark are listed as text.
+
+## Project-sourced replacements
+
+- [cilium](https://github.com/cncf/artwork/blob/main/projects/cilium/icon/color/cilium_icon-color.svg) — upstream blob `d3df89b0a0b51c120922bc2917ef9731f8c72a23`
+- [gateway-api](https://github.com/kubernetes-sigs/gateway-api/blob/main/site/static/images/logo/logo.svg) — upstream blob `da33c5a2394b943d363c888eb28f0c3846fff17e`
+- [cluster-api](https://github.com/kubernetes-sigs/cluster-api/blob/main/docs/logos/icons/cluster.svg) — upstream blob `dce5a5632fd296ab72e825a68e3179815ec915be`
+- [kamaji](https://github.com/clastix/kamaji/blob/master/assets/logo.svg) — upstream blob `b53bb30dedbf5f8139d878bf3cadf776529e4458`
+- [cosign](https://github.com/sigstore/community/blob/main/artwork/cosign/icons/color/sigstore_cosign-icon-color.svg) — upstream blob `d7f060112bba7672bc4ff443c0856676c7835a09`
+
+Cluster API uses its official cluster resource icon, not a separate project brand mark. All artwork remains subject to the respective project trademark policies.

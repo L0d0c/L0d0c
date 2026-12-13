@@ -22,43 +22,39 @@ Application deployment · Multi-cloud Kubernetes · GitOps · Networking · Data
 
 ## Technology
 
-Technologies and engineering concepts I work with and explore across my projects.
+Technologies I work with and explore across my projects. Select any logo or name to visit its official project website or repository.
 
 ### Cloud native & distributed systems
 
-<img src="assets/tech/kubernetes.svg" width="40" height="40" alt="Kubernetes" title="Kubernetes" /> <img src="assets/tech/talos.svg" width="40" height="40" alt="Talos Linux" title="Talos Linux" /> <img src="assets/tech/cilium.svg" width="40" height="40" alt="Cilium" title="Cilium" /> <img src="assets/tech/docker.svg" width="40" height="40" alt="Docker" title="Docker" /> <img src="assets/tech/gateway-api.svg" width="40" height="40" alt="Gateway API" title="Gateway API" /> <img src="assets/tech/cluster-api.svg" width="40" height="40" alt="Cluster API" title="Cluster API" /> <img src="assets/tech/kamaji.svg" width="40" height="40" alt="Kamaji" title="Kamaji" /> <img src="assets/tech/karmada.svg" width="40" height="40" alt="Karmada" title="Karmada" /> <img src="assets/tech/kcp.svg" width="40" height="40" alt="kcp" title="kcp" /> <img src="assets/tech/capsule.svg" width="40" height="40" alt="Capsule" title="Capsule" />
+<a href="https://kubernetes.io/"><img src="assets/tech/kubernetes.svg" width="44" height="44" alt="Kubernetes" title="Kubernetes — official project" /></a> <a href="https://www.talos.dev/"><img src="assets/tech/talos.svg" width="44" height="44" alt="Talos Linux" title="Talos Linux — official project" /></a> <a href="https://cilium.io/"><img src="assets/tech/cilium.svg" width="44" height="44" alt="Cilium" title="Cilium — official project" /></a> <a href="https://www.docker.com/"><img src="assets/tech/docker.svg" width="44" height="44" alt="Docker" title="Docker — official project" /></a> <a href="https://gateway-api.sigs.k8s.io/"><img src="assets/tech/gateway-api.svg" width="44" height="44" alt="Gateway API" title="Gateway API — official project" /></a> <a href="https://cluster-api.sigs.k8s.io/"><img src="assets/tech/cluster-api.svg" width="44" height="44" alt="Cluster API" title="Cluster API — official project" /></a> <a href="https://github.com/clastix/kamaji"><img src="assets/tech/kamaji.svg" width="44" height="44" alt="Kamaji" title="Kamaji — official project" /></a> <a href="https://karmada.io/"><img src="assets/tech/karmada.svg" width="44" height="44" alt="Karmada" title="Karmada — official project" /></a> <a href="https://www.kcp.io/"><img src="assets/tech/kcp.svg" width="44" height="44" alt="kcp" title="kcp — official project" /></a> <a href="https://projectcapsule.dev/"><img src="assets/tech/capsule.svg" width="44" height="44" alt="Capsule" title="Capsule — official project" /></a>
 
-Kubernetes · Talos Linux · Cilium · Docker · Gateway API · Cluster API · Kamaji · Karmada · kcp · Capsule
+[Kubernetes](https://kubernetes.io/) · [Talos Linux](https://www.talos.dev/) · [Cilium](https://cilium.io/) · [Docker](https://www.docker.com/) · [Gateway API](https://gateway-api.sigs.k8s.io/) · [Cluster API](https://cluster-api.sigs.k8s.io/) · [Kamaji](https://github.com/clastix/kamaji) · [Karmada](https://karmada.io/) · [kcp](https://www.kcp.io/) · [Capsule](https://projectcapsule.dev/)
 
 ### GitOps & automation
 
-<img src="assets/tech/flux.svg" width="40" height="40" alt="Flux" title="Flux" /> <img src="assets/tech/renovate.svg" width="40" height="40" alt="Renovate" title="Renovate" /> <img src="assets/tech/githubactions.svg" width="40" height="40" alt="GitHub Actions" title="GitHub Actions" /> <img src="assets/tech/opentofu.svg" width="40" height="40" alt="OpenTofu" title="OpenTofu" /> <img src="assets/tech/ansible.svg" width="40" height="40" alt="Ansible" title="Ansible" />
+<a href="https://fluxcd.io/"><img src="assets/tech/flux.svg" width="44" height="44" alt="Flux" title="Flux — official project" /></a> <a href="https://docs.renovatebot.com/"><img src="assets/tech/renovate.svg" width="44" height="44" alt="Renovate" title="Renovate — official project" /></a> <a href="https://github.com/features/actions"><img src="assets/tech/githubactions.svg" width="44" height="44" alt="GitHub Actions" title="GitHub Actions — official project" /></a> <a href="https://opentofu.org/"><img src="assets/tech/opentofu.svg" width="44" height="44" alt="OpenTofu" title="OpenTofu — official project" /></a> <a href="https://www.ansible.com/"><img src="assets/tech/ansible.svg" width="44" height="44" alt="Ansible" title="Ansible — official project" /></a>
 
-Flux · Renovate · GitHub Actions · OpenTofu · Ansible
+[Flux](https://fluxcd.io/) · [Renovate](https://docs.renovatebot.com/) · [GitHub Actions](https://github.com/features/actions) · [OpenTofu](https://opentofu.org/) · [Ansible](https://www.ansible.com/)
 
 ### Software engineering
 
-<img src="assets/tech/go.svg" width="40" height="40" alt="Go" title="Go" /> <img src="assets/tech/typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript" /> <img src="assets/tech/react.svg" width="40" height="40" alt="React" title="React" /> <img src="assets/tech/astro.svg" width="40" height="40" alt="Astro" title="Astro" /> <img src="assets/tech/python.svg" width="40" height="40" alt="Python" title="Python" />
+<a href="https://go.dev/"><img src="assets/tech/go.svg" width="44" height="44" alt="Go" title="Go — official project" /></a> <a href="https://www.typescriptlang.org/"><img src="assets/tech/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript — official project" /></a> <a href="https://react.dev/"><img src="assets/tech/react.svg" width="44" height="44" alt="React" title="React — official project" /></a> <a href="https://astro.build/"><img src="assets/tech/astro.svg" width="44" height="44" alt="Astro" title="Astro — official project" /></a> <a href="https://www.python.org/"><img src="assets/tech/python.svg" width="44" height="44" alt="Python" title="Python — official project" /></a>
 
-Go · TypeScript · React · Astro · Python
+[Go](https://go.dev/) · [TypeScript](https://www.typescriptlang.org/) · [React](https://react.dev/) · [Astro](https://astro.build/) · [Python](https://www.python.org/)
 
 ### Data & observability
 
-<img src="assets/tech/postgresql.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" /> <img src="assets/tech/cloudnativepg.svg" width="40" height="40" alt="CloudNativePG" title="CloudNativePG" /> <img src="assets/tech/s3-storage.svg" width="40" height="40" alt="S3-compatible storage" title="S3-compatible storage" /> <img src="assets/tech/prometheus.svg" width="40" height="40" alt="Prometheus" title="Prometheus" /> <img src="assets/tech/grafana.svg" width="40" height="40" alt="Grafana" title="Grafana" /> <img src="assets/tech/opentelemetry.svg" width="40" height="40" alt="OpenTelemetry" title="OpenTelemetry" />
+<a href="https://www.postgresql.org/"><img src="assets/tech/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL — official project" /></a> <a href="https://cloudnative-pg.io/"><img src="assets/tech/cloudnativepg.svg" width="44" height="44" alt="CloudNativePG" title="CloudNativePG — official project" /></a> <a href="https://prometheus.io/"><img src="assets/tech/prometheus.svg" width="44" height="44" alt="Prometheus" title="Prometheus — official project" /></a> <a href="https://grafana.com/"><img src="assets/tech/grafana.svg" width="44" height="44" alt="Grafana" title="Grafana — official project" /></a> <a href="https://opentelemetry.io/"><img src="assets/tech/opentelemetry.svg" width="44" height="44" alt="OpenTelemetry" title="OpenTelemetry — official project" /></a>
 
-PostgreSQL · CloudNativePG · S3-compatible storage · Prometheus · Grafana · OpenTelemetry
+[PostgreSQL](https://www.postgresql.org/) · [CloudNativePG](https://cloudnative-pg.io/) · [Prometheus](https://prometheus.io/) · [Grafana](https://grafana.com/) · [OpenTelemetry](https://opentelemetry.io/)
 
-### Security & identity
+### Security & developer tooling
 
-<img src="assets/tech/zero-trust.svg" width="40" height="40" alt="Zero Trust" title="Zero Trust" /> <img src="assets/tech/oauth.svg" width="40" height="40" alt="OAuth" title="OAuth" /> <img src="assets/tech/cosign.svg" width="40" height="40" alt="Cosign" title="Cosign" /> <img src="assets/tech/trivy.svg" width="40" height="40" alt="Trivy" title="Trivy" /> <img src="assets/tech/sbom.svg" width="40" height="40" alt="SBOM" title="SBOM" /> <img src="assets/tech/gitleaks.svg" width="40" height="40" alt="Gitleaks" title="Gitleaks" />
+<a href="https://github.com/sigstore/cosign"><img src="assets/tech/cosign.svg" width="44" height="44" alt="Cosign" title="Cosign — official project" /></a> <a href="https://trivy.dev/"><img src="assets/tech/trivy.svg" width="44" height="44" alt="Trivy" title="Trivy — official project" /></a> <a href="https://modelcontextprotocol.io/"><img src="assets/tech/modelcontextprotocol.svg" width="44" height="44" alt="MCP" title="MCP — official project" /></a>
 
-Zero Trust · OAuth · Cosign · Trivy · SBOM · Gitleaks
+[Cosign](https://github.com/sigstore/cosign) · [Trivy](https://trivy.dev/) · [MCP](https://modelcontextprotocol.io/)
 
-### AI & developer tooling
-
-<img src="assets/tech/ai-agents.svg" width="40" height="40" alt="AI agents" title="AI agents" /> <img src="assets/tech/modelcontextprotocol.svg" width="40" height="40" alt="MCP" title="MCP" />
-
-AI agents · MCP
+**Additional tools and concepts:** [Gitleaks](https://github.com/gitleaks/gitleaks) · [OAuth](https://oauth.net/) · [SBOM](https://www.cisa.gov/sbom) · Zero Trust · S3-compatible storage · AI agents
 
 ## Engineering philosophy
 
