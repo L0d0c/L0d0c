@@ -1,22 +1,24 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Hi, I'm Loïc (L0d0c). Building cloud-native platforms — platform engineering, DevOps &amp; SRE, software architecture." />
+<img src="assets/profile-hero.svg" width="100%" alt="Hi, I'm Loïc (L0d0c). Building cloud-native platforms." />
 
-<br />
+<p><strong>Platform Engineering · DevOps &amp; SRE · Software Architecture</strong></p>
 
-**[NovaStax](https://novastax.cloud) &nbsp;·&nbsp; [What I build](#01--featured-project) &nbsp;·&nbsp; [Technology](#02--technology--engineering) &nbsp;·&nbsp; [Engineering philosophy](#03--engineering-philosophy)**
+<p><a href="#about-me">About</a> &nbsp;·&nbsp; <a href="#novastax">NovaStax</a> &nbsp;·&nbsp; <a href="#technology">Technology</a> &nbsp;·&nbsp; <a href="#engineering-philosophy">Philosophy</a></p>
 
 </div>
 
-I design and build cloud-native platforms, distributed systems and developer tools. My focus is on reliable, secure and automated systems that remain understandable and easy to operate.
+## About me
 
-I believe developer experience and infrastructure control should go hand in hand.
+I design and build cloud-native platforms, distributed systems and developer tools with a focus on **reliability, security, automation and developer experience**.
 
-## 01 / Featured project
+My goal is to make powerful systems understandable, reproducible and easy to operate — without unnecessary complexity or vendor lock-in.
 
-<a href="https://novastax.cloud"><img src="assets/novastax-feature.svg" width="100%" alt="NovaStax — a European developer platform. From development to production, without compromising control. Visit novastax.cloud." /></a>
+## NovaStax
 
-I'm currently building **[NovaStax](https://novastax.cloud)**, a European developer platform designed to bring the application lifecycle together, from development to production.
+<a href="https://novastax.cloud"><img src="assets/novastax-feature.svg" width="100%" alt="NovaStax — European developer platform. Explore novastax.cloud." /></a>
+
+I'm currently building **[NovaStax](https://novastax.cloud)**, a European developer platform designed to bring the application lifecycle together, from development to production, without compromising control.
 
 | Application platform | Cloud-native foundations |
 | :--- | :--- |
@@ -24,99 +26,48 @@ I'm currently building **[NovaStax](https://novastax.cloud)**, a European develo
 | Databases, storage & networking | GitOps & infrastructure automation |
 | Developer tooling & AI agents | Identity, security & observability |
 
-**The ambition:** make complex infrastructure easier to use without sacrificing flexibility, portability or control.
+## Technology
 
-## 02 / Technology & engineering
+A selection of the technologies I work with and explore across my projects.
 
-<img src="assets/core-stack.svg" width="100%" alt="Core technologies: Kubernetes, Talos Linux, Go, GitOps, AI and MCP." />
+### Cloud native & distributed systems
 
-<br />
+<img src="assets/tech/kubernetes.svg" width="43" height="43" alt="Kubernetes" title="Kubernetes" /> &nbsp; <img src="assets/tech/talos.svg" width="43" height="43" alt="Talos Linux" title="Talos Linux" /> &nbsp; <img src="assets/tech/docker.svg" width="43" height="43" alt="Docker" title="Docker" />
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+Kubernetes · Talos Linux · Cilium · Gateway API · Cluster API · Kamaji · Karmada · kcp · Capsule
 
-**Cloud Native & Distributed Systems**
+### GitOps & automation
 
-Kubernetes · Talos Linux · Cilium · Gateway API  
-Cluster API · Kamaji · Karmada · kcp · Capsule
+<img src="assets/tech/githubactions.svg" width="43" height="43" alt="GitHub Actions" title="GitHub Actions" /> &nbsp; <img src="assets/tech/ansible.svg" width="43" height="43" alt="Ansible" title="Ansible" />
 
-</td>
-<td width="50%" valign="top">
+Flux · Renovate · GitHub Actions · OpenTofu · Ansible
 
-**GitOps & Automation**
+### Software engineering
 
-Flux · Renovate · GitHub Actions  
-OpenTofu · Ansible
+<img src="assets/tech/go.svg" width="43" height="43" alt="Go" title="Go" /> &nbsp; <img src="assets/tech/typescript.svg" width="43" height="43" alt="TypeScript" title="TypeScript" /> &nbsp; <img src="assets/tech/react.svg" width="43" height="43" alt="React" title="React" /> &nbsp; <img src="assets/tech/astro.svg" width="43" height="43" alt="Astro" title="Astro" /> &nbsp; <img src="assets/tech/python.svg" width="43" height="43" alt="Python" title="Python" />
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+Go · TypeScript · React · Astro · Python
 
-**Software Engineering**
+### Data, storage & observability
 
-Go · TypeScript · Python  
-React · Astro
+<img src="assets/tech/postgresql.svg" width="43" height="43" alt="PostgreSQL" title="PostgreSQL" /> &nbsp; <img src="assets/tech/prometheus.svg" width="43" height="43" alt="Prometheus" title="Prometheus" /> &nbsp; <img src="assets/tech/grafana.svg" width="43" height="43" alt="Grafana" title="Grafana" /> &nbsp; <img src="assets/tech/opentelemetry.svg" width="43" height="43" alt="OpenTelemetry" title="OpenTelemetry" />
 
-</td>
-<td valign="top">
+PostgreSQL · CloudNativePG · S3-compatible storage · Prometheus · Grafana · OpenTelemetry
 
-**Data & Storage**
+### Security, identity & AI
 
-PostgreSQL · CloudNativePG  
-S3-compatible storage
+Zero Trust · OAuth · Cosign · Trivy · SBOM · Gitleaks  
+AI agents · MCP · Developer tooling
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+## Engineering philosophy
 
-**Observability & Reliability**
-
-Prometheus · Grafana  
-OpenTelemetry
-
-</td>
-<td valign="top">
-
-**Security & Identity**
-
-Zero Trust · OAuth · Cosign  
-Trivy · SBOM · Gitleaks
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**AI & Developer Tooling**
-
-AI agents · MCP  
-Developer automation
-
-</td>
-<td valign="top">
-
-**Cloud Infrastructure**
-
-European cloud providers  
-Bare-metal Kubernetes · Multi-cloud
-
-</td>
-</tr>
-</table>
-
-## 03 / Engineering philosophy
-
-| Principle | What it means to me |
+| Principle | Approach |
 | :--- | :--- |
 | **Open source first** | Transparency, portability and freedom of choice. |
-| **Security by design** | Security belongs in the architecture, not as an afterthought. |
+| **Security by design** | Security belongs in the architecture. |
 | **Native automation** | Declarative, reproducible and resilient systems. |
 | **Developer experience** | Reduce complexity without removing control. |
 | **Digital sovereignty** | Build with independence and portability in mind. |
-| **Continuous improvement** | Explore, experiment and challenge existing approaches. |
 
 ---
 
@@ -125,5 +76,7 @@ Bare-metal Kubernetes · Multi-cloud
 **Build powerful systems. Keep them simple to operate.**
 
 <sub>Loïc · L0d0c &nbsp; / &nbsp; <a href="https://novastax.cloud">novastax.cloud</a></sub>
+
+<sub>Technology icons: <a href="assets/tech/NOTICE.md">Devicon and respective trademark owners</a>.</sub>
 
 </div>
