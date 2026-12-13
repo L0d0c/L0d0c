@@ -1,11 +1,10 @@
 # Technology icons
 
-Artwork from [Devicon](https://github.com/devicons/devicon), distributed under its [MIT license](LICENSE). Original trademarks belong to their respective owners; inclusion identifies technologies and does not imply affiliation or endorsement. Icons are embedded within locally styled tiles.
+Artwork from [Devicon](https://github.com/devicons/devicon), distributed under its [MIT license](LICENSE). Original trademarks belong to their respective owners; inclusion identifies technologies and does not imply affiliation or endorsement. Technology marks are displayed without decorative backgrounds or borders.
 
 - [kubernetes](https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-original.svg) — upstream blob `1ceb39f940cf8f0a1bc743190ea12267b7ad416e`
 - [talos](https://github.com/devicons/devicon/blob/master/icons/talos/talos-original.svg) — upstream blob `07d9c31ed8c966b2eae914bf34b69c0ff1b00bbd`
 - [githubactions](https://github.com/devicons/devicon/blob/master/icons/githubactions/githubactions-original.svg) — upstream blob `2929e024f398fda63873ff5e94ec8d3e9833948f`
-- [ansible](https://github.com/devicons/devicon/blob/master/icons/ansible/ansible-original.svg) — upstream blob `ef2ba5f0b93811b8bf30b61e86393c48d32df0e5`
 - [go](https://github.com/devicons/devicon/blob/master/icons/go/go-original.svg) — upstream blob `433778040df57e9a81529c37fcb6baf70f78ee3d`
 - [typescript](https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg) — upstream blob `e1db5f196597f0815d315dfacf4191bb3df75fa4`
 - [react](https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg) — upstream blob `9af92b9dd783a9e1a2f07bdc5376724c08f05ef2`
