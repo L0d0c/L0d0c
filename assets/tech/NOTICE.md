@@ -4,7 +4,6 @@ Artwork from [Devicon](https://github.com/devicons/devicon), distributed under i
 
 - [kubernetes](https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-original.svg) — upstream blob `1ceb39f940cf8f0a1bc743190ea12267b7ad416e`
 - [talos](https://github.com/devicons/devicon/blob/master/icons/talos/talos-original.svg) — upstream blob `07d9c31ed8c966b2eae914bf34b69c0ff1b00bbd`
-- [docker](https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg) — upstream blob `bbeaed2effdc1f6840aff73491a5faa2a585885b`
 - [githubactions](https://github.com/devicons/devicon/blob/master/icons/githubactions/githubactions-original.svg) — upstream blob `2929e024f398fda63873ff5e94ec8d3e9833948f`
 - [ansible](https://github.com/devicons/devicon/blob/master/icons/ansible/ansible-original.svg) — upstream blob `ef2ba5f0b93811b8bf30b61e86393c48d32df0e5`
 - [go](https://github.com/devicons/devicon/blob/master/icons/go/go-original.svg) — upstream blob `433778040df57e9a81529c37fcb6baf70f78ee3d`
@@ -13,7 +12,6 @@ Artwork from [Devicon](https://github.com/devicons/devicon), distributed under i
 - [astro](https://github.com/devicons/devicon/blob/master/icons/astro/astro-original.svg) — upstream blob `125344577a17f46fec06b653c99fe3774a05e7ca`
 - [python](https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg) — upstream blob `e0e096a24e59fb9f1e501899389e3905c6c27cd7`
 - [postgresql](https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg) — upstream blob `4656cb79adde771d6eb3bf58647f4e82e89e083b`
-- [prometheus](https://github.com/devicons/devicon/blob/master/icons/prometheus/prometheus-original.svg) — upstream blob `4925b72d7087f8fb8eb47b523f931a2f148beb53`
 - [grafana](https://github.com/devicons/devicon/blob/master/icons/grafana/grafana-original.svg) — upstream blob `0387019732aa7a73300adfb381d1335881326575`
 - [opentelemetry](https://github.com/devicons/devicon/blob/master/icons/opentelemetry/opentelemetry-original.svg) — upstream blob `d7c352f83b294d9073aecb4ddeffea169c745e56`
 
@@ -42,3 +40,14 @@ The previously used conceptual pictograms have been removed or replaced with pro
 - [cosign](https://github.com/sigstore/community/blob/main/artwork/cosign/icons/color/sigstore_cosign-icon-color.svg) — upstream blob `d7f060112bba7672bc4ff443c0856676c7835a09`
 
 Cluster API uses its official cluster resource icon, not a separate project brand mark. All artwork remains subject to the respective project trademark policies.
+
+## Updated and added artwork
+
+- [Docker](https://github.com/simple-icons/simple-icons/blob/develop/icons/docker.svg) — upstream blob `b6492c5eac4b7e2520712690c2a71debf6810718`.
+- [VictoriaMetrics](https://github.com/simple-icons/simple-icons/blob/develop/icons/victoriametrics.svg) — upstream blob `6ba4c7194f7e50d89112b0811439bd29c4b964ff`.
+- [Cloudflare](https://github.com/simple-icons/simple-icons/blob/develop/icons/cloudflare.svg) — upstream blob `a1cf2d6d3da27594b1862e5e9dde12e2629e0361`.
+- [Helm](https://github.com/simple-icons/simple-icons/blob/develop/icons/helm.svg) — upstream blob `ac7b23916e1a943b87276f3228193237c8830386`.
+- [Authentik](https://github.com/simple-icons/simple-icons/blob/develop/icons/authentik.svg) — upstream blob `c1b3eb86397c967e9716a036b9a025c4c563fa68`.
+- [Tailwind CSS](https://github.com/simple-icons/simple-icons/blob/develop/icons/tailwindcss.svg) — upstream blob `38b493fd95d11c57c205f6c76aea1a8dda16291f`.
+
+Docker uses the updated symbol; see [Docker brand resources](https://www.docker.com/company/newsroom/media-resources/).
