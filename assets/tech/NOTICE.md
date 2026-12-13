@@ -51,3 +51,10 @@ Cluster API uses its official cluster resource icon, not a separate project bran
 - [Tailwind CSS](https://github.com/simple-icons/simple-icons/blob/develop/icons/tailwindcss.svg) — upstream blob `38b493fd95d11c57c205f6c76aea1a8dda16291f`.
 
 Docker uses the updated symbol; see [Docker brand resources](https://www.docker.com/company/newsroom/media-resources/).
+
+- [crossplane](https://github.com/cncf/artwork/blob/main/projects/crossplane/icon/color/crossplane-icon-color.svg) — upstream blob `2824417477442c8e703165dcdfeab9c9cf11bacf`.
+- [velero](https://github.com/cncf/artwork/blob/main/projects/velero/icon/color/velero-icon-color.svg) — upstream blob `1dbfe163f174fd300ec1d3e6b6f12e5d9f53eea1`.
+- [kyverno](https://github.com/cncf/artwork/blob/main/projects/kyverno/icon/color/kyverno-icon-color.svg) — upstream blob `41bd9bd22851a5d54c401c691066b6f065cb9e28`.
+- [cert-manager](https://github.com/cncf/artwork/blob/main/projects/cert-manager/icon/color/cert-manager-icon-color.svg) — upstream blob `89e8e50d1e34b55cfc91b7ec4ba0967687ffddec`.
+- [nuxt](https://github.com/devicons/devicon/blob/master/icons/nuxt/nuxt-original.svg) — upstream blob `257aee70de8856a541991f171a97b0e4932ef5fe`.
+- [vuejs](https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg) — upstream blob `27afad0c44c4d0e3d2d1f52f8f5e797e6d46f014`.

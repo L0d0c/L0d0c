@@ -1,68 +1,81 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Hi, I'm Loïc (L0d0c). Building cloud-native platforms." />
+<img src="assets/profile-hero.svg" width="100%" alt="Loïc · L0d0c — Building cloud-native platforms" />
 
-<p><a href="#about">About</a> &nbsp;·&nbsp; <a href="#novastax">NovaStax</a> &nbsp;·&nbsp; <a href="#technology">Technology</a> &nbsp;·&nbsp; <a href="#engineering-philosophy">Philosophy</a></p>
+<a href="#novastax">NovaStax</a> &nbsp;·&nbsp; <a href="#technology">Technology</a> &nbsp;·&nbsp; <a href="#engineering-philosophy">Engineering philosophy</a>
 
 </div>
 
-## About
-
-I design and build cloud-native platforms, distributed systems and developer tools, with a focus on **reliability, security, automation and developer experience**.
-
-My goal is to make powerful systems understandable, reproducible and easy to operate — without unnecessary complexity or vendor lock-in.
+I build cloud-native platforms, distributed systems and developer tools. My work brings software engineering and infrastructure together, with an emphasis on **security, reliability, automation and developer experience**.
 
 ## NovaStax
 
-<a href="https://novastax.cloud"><img src="assets/novastax-feature.svg" width="100%" alt="NovaStax — European developer platform. Explore novastax.cloud." /></a>
+<a href="https://novastax.cloud"><img src="assets/novastax-feature.svg" width="100%" alt="NovaStax — European developer platform" /></a>
 
-I'm currently building **[NovaStax](https://novastax.cloud)** to bring the application lifecycle together, from development to production, without compromising control.
+**[NovaStax](https://novastax.cloud)** is the platform I'm building to simplify the application lifecycle, from development to production, while keeping teams in control of their applications and infrastructure.
 
-Application deployment · Multi-cloud Kubernetes · GitOps · Networking · Data & storage · Identity & security · Observability · AI agents
+Deployment · Kubernetes · GitOps · Networking · Data · Security · Observability · AI agents
+
+[Explore NovaStax](https://novastax.cloud) &nbsp;·&nbsp; [Architecture](https://architecture.novastax.cloud/) &nbsp;·&nbsp; [Service status](https://status.novastax.cloud/)
 
 ## Technology
 
-Technologies I work with and explore across my projects. Select any logo or name to visit its official project website or repository.
+A curated view of the tools I use across application development and platform engineering, with ongoing work identified separately. Each technology links directly to its official website or project.
 
-### Cloud native & distributed systems
+### Cloud native & networking
 
-<a href="https://kubernetes.io/"><img src="assets/tech/kubernetes.svg" width="44" height="44" alt="Kubernetes" title="Kubernetes — official project" /></a> <a href="https://www.talos.dev/"><img src="assets/tech/talos.svg" width="44" height="44" alt="Talos Linux" title="Talos Linux — official project" /></a> <a href="https://cilium.io/"><img src="assets/tech/cilium.svg" width="44" height="44" alt="Cilium" title="Cilium — official project" /></a> <a href="https://www.docker.com/"><img src="assets/tech/docker.svg" width="44" height="44" alt="Docker" title="Docker — official project" /></a> <a href="https://gateway-api.sigs.k8s.io/"><img src="assets/tech/gateway-api.svg" width="44" height="44" alt="Gateway API" title="Gateway API — official project" /></a> <a href="https://cluster-api.sigs.k8s.io/"><img src="assets/tech/cluster-api.svg" width="44" height="44" alt="Cluster API" title="Cluster API — official project" /></a> <a href="https://github.com/clastix/kamaji"><img src="assets/tech/kamaji.svg" width="44" height="44" alt="Kamaji" title="Kamaji — official project" /></a> <a href="https://karmada.io/"><img src="assets/tech/karmada.svg" width="44" height="44" alt="Karmada" title="Karmada — official project" /></a> <a href="https://www.kcp.io/"><img src="assets/tech/kcp.svg" width="44" height="44" alt="kcp" title="kcp — official project" /></a> <a href="https://projectcapsule.dev/"><img src="assets/tech/capsule.svg" width="44" height="44" alt="Capsule" title="Capsule — official project" /></a>
+Declarative Kubernetes environments, distributed control planes and secure connectivity.
 
-[Kubernetes](https://kubernetes.io/) · [Talos Linux](https://www.talos.dev/) · [Cilium](https://cilium.io/) · [Docker](https://www.docker.com/) · [Gateway API](https://gateway-api.sigs.k8s.io/) · [Cluster API](https://cluster-api.sigs.k8s.io/) · [Kamaji](https://github.com/clastix/kamaji) · [Karmada](https://karmada.io/) · [kcp](https://www.kcp.io/) · [Capsule](https://projectcapsule.dev/)
+<p><a href="https://kubernetes.io/"><img src="assets/tech/kubernetes.svg" width="30" height="30" alt="" />&nbsp;Kubernetes</a> &nbsp;·&nbsp; <a href="https://www.talos.dev/"><img src="assets/tech/talos.svg" width="30" height="30" alt="" />&nbsp;Talos Linux</a> &nbsp;·&nbsp; <a href="https://cilium.io/"><img src="assets/tech/cilium.svg" width="30" height="30" alt="" />&nbsp;Cilium</a> &nbsp;·&nbsp; <a href="https://gateway-api.sigs.k8s.io/"><img src="assets/tech/gateway-api.svg" width="30" height="30" alt="" />&nbsp;Gateway API</a> &nbsp;·&nbsp; <a href="https://www.docker.com/"><img src="assets/tech/docker.svg" width="30" height="30" alt="" />&nbsp;Docker</a> &nbsp;·&nbsp; <a href="https://cluster-api.sigs.k8s.io/"><img src="assets/tech/cluster-api.svg" width="30" height="30" alt="" />&nbsp;Cluster API</a> &nbsp;·&nbsp; <a href="https://www.cloudflare.com/"><img src="assets/tech/cloudflare.svg" width="30" height="30" alt="" />&nbsp;Cloudflare</a></p>
 
-### GitOps & automation
+Multi-cluster work: [Kamaji](https://github.com/clastix/kamaji) · [Karmada](https://karmada.io/) · [kcp](https://www.kcp.io/) · [Capsule](https://projectcapsule.dev/).
 
-<a href="https://fluxcd.io/"><img src="assets/tech/flux.svg" width="44" height="44" alt="Flux" title="Flux — official project" /></a> <a href="https://docs.renovatebot.com/"><img src="assets/tech/renovate.svg" width="44" height="44" alt="Renovate" title="Renovate — official project" /></a> <a href="https://github.com/features/actions"><img src="assets/tech/githubactions.svg" width="44" height="44" alt="GitHub Actions" title="GitHub Actions — official project" /></a> <a href="https://opentofu.org/"><img src="assets/tech/opentofu.svg" width="44" height="44" alt="OpenTofu" title="OpenTofu — official project" /></a> <a href="https://www.ansible.com/"><img src="assets/tech/ansible.svg" width="44" height="44" alt="Ansible" title="Ansible — official project" /></a>
+### GitOps & delivery
 
-[Flux](https://fluxcd.io/) · [Renovate](https://docs.renovatebot.com/) · [GitHub Actions](https://github.com/features/actions) · [OpenTofu](https://opentofu.org/) · [Ansible](https://www.ansible.com/)
+Reproducible infrastructure, continuous reconciliation and automated software delivery.
+
+<p><a href="https://fluxcd.io/"><img src="assets/tech/flux.svg" width="30" height="30" alt="" />&nbsp;Flux</a> &nbsp;·&nbsp; <a href="https://helm.sh/"><img src="assets/tech/helm.svg" width="30" height="30" alt="" />&nbsp;Helm</a> &nbsp;·&nbsp; <a href="https://github.com/features/actions"><img src="assets/tech/githubactions.svg" width="30" height="30" alt="" />&nbsp;GitHub Actions</a> &nbsp;·&nbsp; <a href="https://docs.renovatebot.com/"><img src="assets/tech/renovate.svg" width="30" height="30" alt="" />&nbsp;Renovate</a> &nbsp;·&nbsp; <a href="https://www.crossplane.io/"><img src="assets/tech/crossplane.svg" width="30" height="30" alt="" />&nbsp;Crossplane</a> &nbsp;·&nbsp; <a href="https://opentofu.org/"><img src="assets/tech/opentofu.svg" width="30" height="30" alt="" />&nbsp;OpenTofu</a></p>
+
+[Sveltos](https://projectsveltos.github.io/sveltos/) for remote-cluster add-ons · [Actions Runner Controller](https://github.com/actions/actions-runner-controller) for Kubernetes-hosted runners.
 
 ### Software engineering
 
-<a href="https://go.dev/"><img src="assets/tech/go.svg" width="44" height="44" alt="Go" title="Go — official project" /></a> <a href="https://www.typescriptlang.org/"><img src="assets/tech/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript — official project" /></a> <a href="https://react.dev/"><img src="assets/tech/react.svg" width="44" height="44" alt="React" title="React — official project" /></a> <a href="https://astro.build/"><img src="assets/tech/astro.svg" width="44" height="44" alt="Astro" title="Astro — official project" /></a> <a href="https://www.python.org/"><img src="assets/tech/python.svg" width="44" height="44" alt="Python" title="Python — official project" /></a>
+Go services and operators, typed APIs and interfaces built around developer experience.
 
-[Go](https://go.dev/) · [TypeScript](https://www.typescriptlang.org/) · [React](https://react.dev/) · [Astro](https://astro.build/) · [Python](https://www.python.org/)
+<p><a href="https://go.dev/"><img src="assets/tech/go.svg" width="30" height="30" alt="" />&nbsp;Go</a> &nbsp;·&nbsp; <a href="https://www.typescriptlang.org/"><img src="assets/tech/typescript.svg" width="30" height="30" alt="" />&nbsp;TypeScript</a> &nbsp;·&nbsp; <a href="https://nuxt.com/"><img src="assets/tech/nuxt.svg" width="30" height="30" alt="" />&nbsp;Nuxt</a> &nbsp;·&nbsp; <a href="https://vuejs.org/"><img src="assets/tech/vuejs.svg" width="30" height="30" alt="" />&nbsp;Vue</a> &nbsp;·&nbsp; <a href="https://tailwindcss.com/"><img src="assets/tech/tailwindcss.svg" width="30" height="30" alt="" />&nbsp;Tailwind CSS</a> &nbsp;·&nbsp; <a href="https://www.python.org/"><img src="assets/tech/python.svg" width="30" height="30" alt="" />&nbsp;Python</a></p>
+
+Frontend modernization in progress: [React](https://react.dev/) · [Astro](https://astro.build/) · [Vite](https://vite.dev/).
 
 ### Data & observability
 
-<a href="https://www.postgresql.org/"><img src="assets/tech/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL — official project" /></a> <a href="https://cloudnative-pg.io/"><img src="assets/tech/cloudnativepg.svg" width="44" height="44" alt="CloudNativePG" title="CloudNativePG — official project" /></a> <a href="https://prometheus.io/"><img src="assets/tech/prometheus.svg" width="44" height="44" alt="Prometheus" title="Prometheus — official project" /></a> <a href="https://grafana.com/"><img src="assets/tech/grafana.svg" width="44" height="44" alt="Grafana" title="Grafana — official project" /></a> <a href="https://opentelemetry.io/"><img src="assets/tech/opentelemetry.svg" width="44" height="44" alt="OpenTelemetry" title="OpenTelemetry — official project" /></a>
+Persistent data, reliable backups and actionable metrics and logs.
 
-[PostgreSQL](https://www.postgresql.org/) · [CloudNativePG](https://cloudnative-pg.io/) · [Prometheus](https://prometheus.io/) · [Grafana](https://grafana.com/) · [OpenTelemetry](https://opentelemetry.io/)
+<p><a href="https://www.postgresql.org/"><img src="assets/tech/postgresql.svg" width="30" height="30" alt="" />&nbsp;PostgreSQL</a> &nbsp;·&nbsp; <a href="https://cloudnative-pg.io/"><img src="assets/tech/cloudnativepg.svg" width="30" height="30" alt="" />&nbsp;CloudNativePG</a> &nbsp;·&nbsp; <a href="https://victoriametrics.com/"><img src="assets/tech/victoriametrics.svg" width="30" height="30" alt="" />&nbsp;VictoriaMetrics</a> &nbsp;·&nbsp; <a href="https://grafana.com/"><img src="assets/tech/grafana.svg" width="30" height="30" alt="" />&nbsp;Grafana</a> &nbsp;·&nbsp; <a href="https://velero.io/"><img src="assets/tech/velero.svg" width="30" height="30" alt="" />&nbsp;Velero</a></p>
 
-### Security & developer tooling
+[VictoriaLogs](https://docs.victoriametrics.com/victorialogs/) for logs · [Grafana Alloy](https://grafana.com/oss/alloy/) for telemetry collection · [OpenTelemetry](https://opentelemetry.io/) for instrumentation · [Barman](https://pgbarman.org/) for database backups.
 
-<a href="https://github.com/sigstore/cosign"><img src="assets/tech/cosign.svg" width="44" height="44" alt="Cosign" title="Cosign — official project" /></a> <a href="https://trivy.dev/"><img src="assets/tech/trivy.svg" width="44" height="44" alt="Trivy" title="Trivy — official project" /></a> <a href="https://modelcontextprotocol.io/"><img src="assets/tech/modelcontextprotocol.svg" width="44" height="44" alt="MCP" title="MCP — official project" /></a>
+### Security & identity
 
-[Cosign](https://github.com/sigstore/cosign) · [Trivy](https://trivy.dev/) · [MCP](https://modelcontextprotocol.io/)
+Identity-aware access, policy enforcement, secure delivery and secret management.
 
-**Additional tools and concepts:** [Gitleaks](https://github.com/gitleaks/gitleaks) · [OAuth](https://oauth.net/) · [SBOM](https://www.cisa.gov/sbom) · Zero Trust · S3-compatible storage · AI agents
+<p><a href="https://goauthentik.io/"><img src="assets/tech/authentik.svg" width="30" height="30" alt="" />&nbsp;Authentik</a> &nbsp;·&nbsp; <a href="https://kyverno.io/"><img src="assets/tech/kyverno.svg" width="30" height="30" alt="" />&nbsp;Kyverno</a> &nbsp;·&nbsp; <a href="https://cert-manager.io/"><img src="assets/tech/cert-manager.svg" width="30" height="30" alt="" />&nbsp;cert-manager</a> &nbsp;·&nbsp; <a href="https://github.com/sigstore/cosign"><img src="assets/tech/cosign.svg" width="30" height="30" alt="" />&nbsp;Cosign</a> &nbsp;·&nbsp; <a href="https://trivy.dev/"><img src="assets/tech/trivy.svg" width="30" height="30" alt="" />&nbsp;Trivy</a></p>
+
+[External Secrets Operator](https://external-secrets.io/) · [OAuth 2.0](https://oauth.net/2/) · [Gitleaks](https://github.com/gitleaks/gitleaks).
+
+### AI agents & developer experience
+
+Connecting developer tools and agents to controlled workflows, with explicit permissions and human review.
+
+<p><a href="https://modelcontextprotocol.io/"><img src="assets/tech/modelcontextprotocol.svg" width="30" height="30" alt="" />&nbsp;MCP</a></p>
+
+Agent integration in progress: [Agent Client Protocol](https://agentclientprotocol.com/) · [Codex](https://github.com/openai/codex) · [Claude Code](https://github.com/anthropics/claude-code) · [OpenCode](https://opencode.ai/).
 
 ## Engineering philosophy
 
-**Open source first.** Transparency, portability and freedom of choice.  
-**Security by design.** Security belongs in the architecture.  
-**Native automation.** Declarative, reproducible and resilient systems.  
-**Developer experience.** Reduce complexity without removing control.  
-**Digital sovereignty.** Build with independence and portability in mind.
+**Open source first** — build with transparency, portability and freedom of choice.  
+**Security by design** — make trust and permissions explicit.  
+**Declarative automation** — prefer reproducible systems over manual operations.  
+**Developer experience** — reduce complexity without taking control away.
 
 ---
 
