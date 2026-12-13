@@ -56,7 +56,7 @@ A developer platform for managing applications from development to production, w
 
 <h3>Multi-cluster & infrastructure</h3>
 
-<p><a href="https://cluster-api.sigs.k8s.io/"><img src="assets/tech/cluster-api.svg" width="22" alt="" /> Cluster API</a> · <a href="https://gateway-api.sigs.k8s.io/"><img src="assets/tech/gateway-api.svg" width="22" alt="" /> Gateway API</a></p>
+<p><a href="https://cluster-api.sigs.k8s.io/"><img src="assets/tech/cluster-api-official.svg" width="22" alt="" /> Cluster API</a> · <a href="https://gateway-api.sigs.k8s.io/"><img src="assets/tech/gateway-api.svg" width="22" alt="" /> Gateway API</a></p>
 
 <p><a href="https://github.com/clastix/kamaji"><img src="assets/tech/kamaji-contrast.svg" width="22" alt="" /> Kamaji</a> · <a href="https://karmada.io/"><img src="assets/tech/karmada.svg" width="22" alt="" /> Karmada</a> · <a href="https://www.kcp.io/"><img src="assets/tech/kcp.svg" width="22" alt="" /> kcp</a></p>
 
